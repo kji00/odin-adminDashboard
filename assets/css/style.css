@@ -3,5 +3,62 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  /* outline: 2px solid red; */
+  outline: 1px solid red;
 }
+
+body {
+  min-height: 100vh;
+}
+
+.container {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-areas: 
+
+  "dash head head"
+  "dash main main"
+  "dash main main"
+  "dash main main"
+  "dash main main"
+  "dash main main"
+}
+
+.header {
+  grid-area: head;
+}
+
+.header-nav ul {
+
+}
+
+.sidebar {
+  grid-area: dash;
+}
+
+.sidebar-nav ul {
+
+}
+
+main {
+  grid-area: main;
+}
+
+.card-container {
+
+}
+
+.card {
+
+}
+
+.announce {
+
+}
+
+.trends {
+
+}
+
+
