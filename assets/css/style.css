@@ -3,7 +3,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  outline: 1px solid red;
+  /* outline: 1px solid red; */
 }
 
 body {
@@ -13,16 +13,15 @@ body {
 .container {
   height: 100vh;
   display: grid;
-  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
   grid-template-areas: 
 
-  "dash head head"
-  "dash main main"
-  "dash main main"
-  "dash main main"
-  "dash main main"
-  "dash main main"
+  "dash head head head"
+  "dash main main announce"
+  "dash main main announce"
+  "dash main main trends"
+  "dash main main trends"
 }
 
 .header {
@@ -43,21 +42,44 @@ body {
 
 main {
   grid-area: main;
-}
-
-.card-container {
-
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 0.5rem;
+  height: 100%;
 }
 
 .card {
-
+  width: 95%;
+  height: 95%;
+  margin: 0.5rem;
+  place-items: center;
+  border-radius: 10px;
+  border-left: 10px solid goldenrod;
+  background-color: blue;
 }
 
 .announce {
+  grid-area: announce;
+  height: 100%;
+}
 
+.announce-container {
+  display: grid;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.announce-card {
+  width: 95%;
+  height: 100%;
+  margin: 0.5rem;
+  place-items: center;
+  background-color: greenyellow;
 }
 
 .trends {
+  grid-area: trends;
 
 }
 
