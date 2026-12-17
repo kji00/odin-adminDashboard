@@ -34,6 +34,7 @@ ul {
   grid-template-rows: 1fr 1fr;
   padding: 1rem;
   box-shadow: rgba(58, 58, 58, 0.15) 7px 7px 5px;
+  z-index:1;
 }
 
 .input-area {
@@ -100,7 +101,7 @@ ul {
   font-weight: bold;
   color: white;
   background-color: rgb(0, 145, 255);
-  border-radius: 10px;
+  border-radius: 25px;
 }
 
 .sidebar {
@@ -177,6 +178,21 @@ main, aside {
   background-color: white;
 }
 
+.card-icon-container {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+}
+
+.card-icon-container img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
 .announce {
   grid-area: announce;
   display: grid;
@@ -218,12 +234,24 @@ main, aside {
 }
 
 .trends-card {
-  place-items: center;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  padding: 20px 20px 20px 40px;
+  gap: 1rem;
   border-radius: 10px;
-  background-color: lightpink;
+  background-color: rgb(179, 146, 255);
 }
 
-.card, .announce-card, .trends-card {
+.trends-img-container img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.card, .announce-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
   padding: 20px;
   box-shadow: rgba(58, 58, 58, 0.15) 7px 7px 5px;
 }
